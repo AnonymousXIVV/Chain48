@@ -1,0 +1,17 @@
+Applied migrations: (none)
+Current schema version: 7
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+  - 0004_team_max_size.sql
+  - 0005_leads.sql
+  - 0006_features.sql
+  - 0007_phase_three.sql
+[Mon Apr 27 16:01:14 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Mon Apr 27 16:20:39 2026] 127.0.0.1:47326 Accepted
+[Mon Apr 27 16:20:39 2026] 127.0.0.1:47326 [401]: POST /api/admin/login
+[Mon Apr 27 16:20:39 2026] 127.0.0.1:47326 Closing
+[Mon Apr 27 16:20:55 2026] 127.0.0.1:49616 Accepted
+[Mon Apr 27 16:20:55 2026] 127.0.0.1:49616 [401]: POST /api/admin/login
+[Mon Apr 27 16:20:55 2026] 127.0.0.1:49616 Closing
